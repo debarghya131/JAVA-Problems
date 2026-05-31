@@ -1,0 +1,26 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+
+# Common build directories
+bin/
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
